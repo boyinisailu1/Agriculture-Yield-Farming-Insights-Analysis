@@ -1,0 +1,29 @@
+-- Agriculture & Crop Yield Analysis – 20 Real-World SQL Practice Questions
+-- Dataset: agriculture_data
+-- Records: 102,676
+-- Columns: 25
+-- Database: MySQL
+
+-- Practice these questions independently using the SQL concepts you've learned: SELECT, WHERE, DISTINCT, ORDER BY, LIMIT, AND, OR, NOT, IN, BETWEEN, and LIKE.
+-- Basic to Intermediate Business Questions
+-- No.	Business question	Concept
+-- 1	Display state name, crop, season and crop yield for all records.	SELECT
+-- 2	Find all agricultural records from Kerala.	WHERE
+-- 3	Identify all unique states available in the dataset.	DISTINCT
+-- 4	Find all unique crops cultivated in India.	DISTINCT
+-- 5	Find agricultural records where crop yield is greater than 5,000.	WHERE
+-- 6	Find records where rainfall is below 1,000 mm.	WHERE
+-- 7	Find records where temperature is greater than 30°C and humidity is above 60%.	AND
+-- 8	Find records belonging to Kerala or Tamil Nadu.	OR
+-- 9	Find all records where irrigation method is not Rainfed.	NOT
+-- 10	Find agricultural records from Kerala, Assam, Tamil Nadu and West Bengal.	IN
+-- 11	Find records where crop yield is between 2,000 and 5,000.	BETWEEN
+-- 12	Find records where soil pH is between 5.5 and 7.0.	BETWEEN
+-- 13	Find records where nitrogen is greater than 50 and potassium is greater than 100.	AND
+-- 14	Find records where irrigation method is Drip or Sprinkler.	IN
+-- 15	Find all unique crop names starting with the letter 'A'.	LIKE
+-- 16	Find all crop names ending with the letter 't'.	LIKE
+-- 17	Find all state names containing the word 'Bengal'.	LIKE
+-- 18	Find the top 20 records with the highest crop yield.	ORDER BY, LIMIT
+-- 19	Find the 10 records with the lowest rainfall.	ORDER BY, LIMIT
+-- 20	Find the top 15 highest-yielding records from Kerala, Assam or Tamil Nadu where rainfall exceeds 1,500 mm.	IN, AND, ORDER BY, LIMIT
