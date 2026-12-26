@@ -10,6 +10,16 @@ The Agriculture Yield & Farming Insights Analysis project focuses on analysing a
 
 The project uses MS Excel for data cleaning and preparation, MySQL for querying and analysing agricultural data, and Power BI for building interactive dashboards that transform raw agricultural data into meaningful business insights.
 
+<img width="1913" height="945" alt="Screenshot 2026-12-14 162155" src="https://github.com/user-attachments/assets/aa5ee704-fc62-4788-8be5-cf859ede0af0" />
+<img width="1913" height="942" alt="Screenshot 2026-12-14 162216" src="https://github.com/user-attachments/assets/27c2d1e0-a86a-4058-ad70-77d33bac072f" />
+<img width="1907" height="945" alt="Screenshot 2026-12-14 162234" src="https://github.com/user-attachments/assets/e8c4808e-d994-45ee-9d4e-9523a803222f" />
+<img width="1912" height="946" alt="Screenshot 2026-12-14 162248" src="https://github.com/user-attachments/assets/cd66f3db-18c4-403a-a2b4-4101bd00a337" />
+
+
+
+
+
+
 ## 🎯 Business Objectives
 
 - Analyse crop yield performance across different states and seasons.
